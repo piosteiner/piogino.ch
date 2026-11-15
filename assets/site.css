@@ -74,6 +74,10 @@ a:hover { text-decoration-color: var(--accent); }
   padding: 6px 8px; cursor: pointer; min-width: 62px;
 }
 .theme-btn:hover { color: var(--ink); border-color: var(--muted); }
+@media (max-width: 420px) {
+  .site-head .wrap { gap: 12px; }
+  .head-nav { gap: 12px; }
+}
 
 /* ---------- landing ---------- */
 
